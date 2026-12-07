@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" 
+		type="text/css" 
+		href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" 
+		referrerpolicy='no-referrer' />
+  <link rel='stylesheet' href='Main.css' />
+  <script src="search.js"></script>
+  <link rel="shortcut icon" href="ikon.png" type="image/png"> 
+  <title>Вер_стат</title>
+  <style>
+    .question {
+      margin-bottom: 1em;
+      padding-left: 5em;
+      padding-right: 5em;
+      margin: 1em;
+    }
+    label {
+      margin-left: 1em; 
+    }
+
+    .button-1 {
+      display: block;
+      margin: 10px auto;
+    }
+
+    #result {
+      margin-top: 20px;
+      font-weight: bold;
+      text-align: center;
+      padding: 20px;   
+      border: 1px solid #b7f5ff; 
+      background-color: #ffffff; 
+      border-radius: 5px;
+      display: none; 
+      margin-bottom: 1em;
+    }
+
+    #result.show {
+      display: block;
+    }
+
+    #testForm {
+      margin-bottom: 20px;
+    }
+    @media screen and (max-width: 600px) {
+      .question {
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+	<div id="wrapper">
+		<div style="display: flex; align-items: center; justify-content: center;">
+			<img src="logo.png" alt="Логотип" class="logo" height="100px">
+			<h1 align="center">ТЕОРИЯ ВЕРОЯТНОСТЕЙ</h1>
+		</div>
+
+		<nav class="navbar">
+			<ul class="list">
+				<li><a href="index.html">Главная</a></li>
+				<li><a href="Видеоуроки.html">Видеоуроки</a></li>
+				<li><a href="Задачи.html">Задачи</a></li>
+                <li><a href="contest.html">Контрольный тест</a></li>
+				<li>
+					<form action="" method="get">
+						<input name="s" placeholder="Искать здесь..." type="search" class='search'>
+						<button type="submit" class='search_but'>Поиск</button>
+					</form>
+				</li>
+			</ul>
+		</nav>
+		
+		<div class="dropdown">
+			<button class="dropdown-button">Меню</button>
+			<div class="dropdown-content">
+				<a href="index.html">Главная</a>
+				<a href="Видеоуроки.html">Видеоуроки</a>
+				<a href="Задачи.html">Задачи</a>
+                <a href="contest.html">Контрольный тест</a>
+			</div>
+		</div>
+    
+    <h1>Контрольный тест по теории вероятностей</h1>
+
+    <form id="testForm">
+      <!-- Вопросы будут добавлены динамически JavaScript -->
+    </form>
+    
+    <button type="button" onclick="checkAnswers()" class="button-1">Проверить</button>
+    
+    <div id="result"></div>
+    
+    <script>
+      // Все задачи с вариантами ответов (15 задач)
+      const allQuestions = [
+        // Из первого файла (8 задач)
+        {
+          id: 'q1',
+          text: 'Собрание, на котором присутствует 25 человек, в том числе 5 женщин, выбирает делегацию из трех человек. Считая, что каждый из присутствующих с одинаковой вероятностью может быть избран, найти вероятность того, что в делегацию войдут 2 женщины и 1 мужчина.',
+          answers: [
+            { value: 'a', text: '0.0870' },
+            { value: 'b', text: '0.1152' },
+            { value: 'c', text: '0.0576' },
+            { value: 'd', text: '0.2304' }
+          ],
+          correct: 'a'
+        },
+        {
+          id: 'q2',
+          text: 'В урне находятся 15 шаров, из них 9 красных и 6 синих. Найти вероятность того, что вынутые наугад 2 шара окажутся красными (без возвращения).',
+          answers: [
+            { value: 'a', text: '0.36' },
+            { value: 'b', text: '0.3429' },
+            { value: 'c', text: '0.24' },
+            { value: 'd', text: '0.40' }
+          ],
+          correct: 'b'
+        },
+        {
+          id: 'q3',
+          text: 'В урне содержатся 10 красных, 15 синих и 5 белых шаров. Из урны вынимают один шар. Требуется найти вероятность того, что этот шар будет красным или белым.',
+          answers: [
+            { value: 'a', text: '1/5' },
+            { value: 'b', text: '3/10' },
+            { value: 'c', text: '3/5' },
+            { value: 'd', text: '1/2' }
+          ],
+          correct: 'd'
+        },
+        {
+          id: 'q4',
+          text: 'В цехе три типа автоматических станков производят одни и те же детали. Производительность их одинакова, но качество работы различно. Станки первого типа производят 94% деталей отличного качества, второго - 90%, третьего - 85%. Все детали в нерассортированном виде сложены на складе. Определить вероятность того, что взятая наудачу деталь окажется отличного качества, если станков первого типа 5 штук, второго - 3, третьего - 2.',
+          answers: [
+            { value: 'a', text: '0.91' },
+            { value: 'b', text: '0.88' },
+            { value: 'c', text: '0.24' },
+            { value: 'd', text: '0.75' }
+          ],
+          correct: 'a'
+        },
+        {
+          id: 'q5',
+          text: 'Найти вероятность того, что в пяти независимых испытаниях событие А появится ровно 4 раза, если вероятность события А в каждом испытании равна 0,4.',
+          answers: [
+            { value: 'a', text: '0.6384' },
+            { value: 'b', text: '0.0500' },
+            { value: 'c', text: '0.0768' },
+            { value: 'd', text: '0.0394' }
+          ],
+          correct: 'c'
+        },
+        {
+          id: 'q6',
+          text: 'Проводят независимые испытания, в каждом из которых вероятность появления события А равна 0,8. Найти наивероятнейшее число появления события А в 100 испытаниях.',
+          answers: [
+            { value: 'a', text: '79' },
+            { value: 'b', text: '80' },
+            { value: 'c', text: '81' },
+            { value: 'd', text: '82' }
+          ],
+          correct: 'b'
+        },
+        {
+          id: 'q7',
+          text: 'Завод отправил на базу 5000 изделий. Вероятность того, что в пути изделие повредится, равна 0,0002. Найти вероятность того, что в базу прибудет ровно 5 негодных изделий.',
+          answers: [
+            { value: 'a', text: '0.0031' },
+            { value: 'b', text: '0.9994' },
+            { value: 'c', text: '0.0361' },
+            { value: 'd', text: '0.0012' }
+          ],
+          correct: 'a'
+        },
+        {
+          id: 'q8',
+          text: 'Проверкой установлено, что из каждых 10 деталей, поступающих на сборку двигателя самолета, 2 нуждаются в доводке. Какова вероятность того, что среди 5 наугад выбранных деталей точно 2 будут нуждаться в доводке?',
+          answers: [
+            { value: 'a', text: '0.2048' },
+            { value: 'b', text: '0.3456' },
+            { value: 'c', text: '0.2304' },
+            { value: 'd', text: '0.1024' }
+          ],
+          correct: 'a'
+        },
+        // Из второго файла (7 задач)
+        {
+          id: 'q9',
+          text: 'Дана вероятность попадания стрелком в мишень - 0,7 и вероятность вылета на соревнования - 0,8. Какова вероятность того, что стрелок попадет в мишень и вылетит на соревнования?',
+          answers: [
+            { value: 'a', text: '0.56' },
+            { value: 'b', text: '0.15' },
+            { value: 'c', text: '0.94' },
+            { value: 'd', text: '0.24' }
+          ],
+          correct: 'a'
+        },
+        {
+          id: 'q10',
+          text: 'Электромагнитная волна может иметь три состояния. Вероятность положительного знака равна 0,4, отрицательного - 0,3, нулевого - 0,3. Какова вероятность того, что знак будет неотрицательным?',
+          answers: [
+            { value: 'a', text: '0.4' },
+            { value: 'b', text: '0.7' },
+            { value: 'c', text: '0.3' },
+            { value: 'd', text: '0.6' }
+          ],
+          correct: 'b'
+        },
+        {
+          id: 'q11',
+          text: 'Цветок кустарника меняет цвет от белого до черного через 5 промежуточных состояний. Найти вероятность того, что случайно выбранный цветок будет иметь средний оттенок (третий из шести).',
+          answers: [
+            { value: 'a', text: '1/6' },
+            { value: 'b', text: '1/3' },
+            { value: 'c', text: '1/2' },
+            { value: 'd', text: '2/3' }
+          ],
+          correct: 'a'
+        },
+        {
+          id: 'q12',
+          text: 'Стереоскопическое изображение появляется с вероятностью 0,9 каждые 2 секунды. Какова вероятность того, что изображение появится через 10 секунд?',
+          answers: [
+            { value: 'a', text: '0.9^5' },
+            { value: 'b', text: '0.9' },
+            { value: 'c', text: '0.1^5' },
+            { value: 'd', text: '1 - 0.9^5' }
+          ],
+          correct: 'd'
+        },
+        {
+          id: 'q13',
+          text: 'Найти вероятность того, что при 1000 испытаниях суммарное число успехов будет не менее 600, если вероятность успеха в одном испытании равна 0,5.',
+          answers: [
+            { value: 'a', text: '≈ 0' },
+            { value: 'b', text: '≈ 0.5' },
+            { value: 'c', text: '≈ 1' },
+            { value: 'd', text: '≈ 0.025' }
+          ],
+          correct: 'a'
+        },
+        {
+          id: 'q14',
+          text: 'В группе из 500 людей вероятность выхода одного человека равна 0,8. Какова вероятность того, что выйдут ровно 400 человек?',
+          answers: [
+            { value: 'a', text: '0.8^400 × 0.2^100' },
+            { value: 'b', text: 'C(500,400) × 0.8^400 × 0.2^100' },
+            { value: 'c', text: '0.8' },
+            { value: 'd', text: '400/500' }
+          ],
+          correct: 'b'
+        },
+        {
+          id: 'q15',
+          text: 'Коэффициент асимметрии зависит от температуры. При температуре менее 32°C асимметрия не превышает 0,025. Какова вероятность того, что случайная температура окажется менее 32°C?',
+          answers: [
+            { value: 'a', text: '0.025' },
+            { value: 'b', text: '0.05' },
+            { value: 'c', text: '0.1' },
+            { value: 'd', text: '0.2' }
+          ],
+          correct: 'c'
+        }
+      ];
+
+      // Выбираем случайные 5 вопросов
+      function getRandomQuestions(questions, count) {
+        const shuffled = [...questions].sort(() => 0.5 - Math.random());
+        return shuffled.slice(0, count);
+      }
+
+      // Генерируем HTML для вопросов
+      function generateQuestionsHTML(selectedQuestions) {
+        let html = '';
+        selectedQuestions.forEach((question, index) => {
+          html += `
+            <div class="question">
+              <p><strong>Задача №${index + 1}.</strong> ${question.text}</p>
+          `;
+          
+          question.answers.forEach(answer => {
+            html += `
+              <label>
+                <input type="radio" name="${question.id}" value="${answer.value}"> 
+                ${answer.text}
+              </label><br>
+            `;
+          });
+          
+          html += `</div>`;
+        });
+        return html;
+      }
+
+      // Инициализация теста при загрузке страницы
+      document.addEventListener('DOMContentLoaded', function() {
+        const selectedQuestions = getRandomQuestions(allQuestions, 5);
+        document.getElementById('testForm').innerHTML = generateQuestionsHTML(selectedQuestions);
+        
+        // Сохраняем выбранные вопросы для проверки
+        window.selectedQuestions = selectedQuestions;
+      });
+
+      // Проверка ответов
+      function checkAnswers() {
+        if (!window.selectedQuestions) return;
+        
+        let score = 0;
+        const totalPoints = window.selectedQuestions.length * 2;
+        
+        window.selectedQuestions.forEach(question => {
+          const selectedAnswer = document.querySelector(`input[name="${question.id}"]:checked`);
+          if (selectedAnswer && selectedAnswer.value === question.correct) {
+            score += 2;
+          }
+        });
+        
+        let grade;
+        const percentage = (score / totalPoints) * 100;
+        
+        if (percentage === 100) {
+          grade = "Отличное знание теории вероятностей. Все задачи решены верно.";
+        } else if (percentage >= 80) {
+          grade = "Хорошее знание теории вероятностей. Допущены незначительные ошибки.";
+        } else if (percentage >= 60) {
+          grade = "Удовлетворительное знание теории вероятностей. Необходимо повторить некоторые темы.";
+        } else {
+          grade = "Недостаточное знание теории вероятностей. Рекомендуется серьезно изучить этот раздел математики.";
+        }
+        
+        document.getElementById('result').innerHTML = 
+          `<h3>Результаты теста</h3>
+           <p>Правильных ответов: ${score/2} из ${totalPoints/2}</p>
+           <p>Ваша оценка: ${score}/${totalPoints} (${percentage.toFixed(1)}%)</p>
+           <p><strong>${grade}</strong></p>`;
+
+        const resultDiv = document.getElementById('result');
+        resultDiv.classList.add('show');
+        
+        // Прокрутка к результату
+        resultDiv.scrollIntoView({ behavior: 'smooth' });
+      }
+    </script>
+    
+    <div class="clear"></div>
+    <div id="footer">
+      <p>Богородская Екатерина Александровна</p>
+      <p>8 953 937 12 99 / @kuturuni</p>
+      <p>Тюрина Марина Александровна</p>
+      <p>89009155575   / @marina_tuyrina</p>
+    </div>
+	</div>
+</body>
+</html>

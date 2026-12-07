@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" 
+		type="text/css" 
+		href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" 
+		referrerpolicy='no-referrer' />
+  <link rel='stylesheet' href='Main.css' /> <!-- Вставь файл ксс -->
+  <script src="search.js"></script>
+  <link rel="shortcut icon" href="ikon.png" type="image/png"> <!-- Иконка сайта-->
+  <title>Вер_стат</title>
+</head>
+<body>
+	<div id="wrapper">
+		<div style="display: flex; align-items: center; justify-content: center;">
+			<img src="logo.png" alt="Логотип" class="logo" height="100px">
+			<h1 align="center">ТЕОРИЯ ВЕРОЯТНОСТЕЙ</h1>
+		</div>
+
+		<nav class="navbar">
+			<ul class="list">
+				<li><a href="index.html">Главная</a></li>
+				<li><a href="Видеоуроки.html">Видеоуроки</a></li>
+				<li><a href="Задачи.html">Задачи</a></li>
+				<li><a href="contest.html">Контрольный тест</a></li>
+				<li>
+					<form action="" method="get">
+						<input name="s" placeholder="Искать здесь..." type="search" class='search'>
+						<button type="submit" class='search_but'>Поиск</button>
+					</form>
+				</li>
+			</ul>
+		</nav>
+		
+		<div class="dropdown">
+			<button class="dropdown-button">Меню</button>
+			<div class="dropdown-content">
+				<a href="index.html">Главная</a>
+				<a href="Видеоуроки.html">Видеоуроки</a>
+				<a href="Задачи.html">Задачи</a>
+				<a href="contest.html">Контрольный тест</a>
+			</div>
+		</div>
+		<div id="content1">
+			<h2>Видеоматериалы по темам Вероятности и статистики</h2>
+		</div>
+		<div class='accordeon'>
+
+			<details class="details">
+				<summary class="details__title" align='left'>ˏˋ°•*⁀➷ Тема 1: Элементы комбинаторики </summary>
+				<div class="details__content" align='center'>
+					<div class="video-container">
+						<video controls preload="auto">
+							<source src="Video\Элементы комбинаторики11.mp4" type="video/mp4">
+						</video>
+					</div>
+					<div class="row">
+						<div class="column">
+							<p class='accord'>Перестановки без повторений: </p>
+							<img src='Формулы\t1_f1.png' height='80'>
+							<p class='accord'>Сочетания без повторений: </p>
+							<img src='Формулы\t1_f3.png' height='80'>
+							<p class='accord'>Размещения без повторений: </p>
+							<img src='Формулы\t1_f5.png' height='80'>
+						</div>
+						<div class="column">
+							<p class='accord'>Перестановки с повторениями: </p>
+							<img src='Формулы\t1_f2.png' height='80'>
+							<p class='accord'>Сочетания с повторениями: </p>
+							<img src='Формулы\t1_f4.png' height='80'>
+							<p class='accord'>Размещения с повторениями: </p>
+							<img src='Формулы\t1_f6.png' height='80'>
+						</div>
+					</div>
+					<div class="dropdown_table">
+						<p class='accord'>Перестановки без повторений: </p>
+						<img src='Формулы\t1_f1.png' height='60'>
+						<p class='accord'>Перестановки с повторениями: </p>
+						<img src='Формулы\t1_f2.png' height='80'>
+						<p class='accord'>Сочетания без повторений: </p>
+						<img src='Формулы\t1_f3.png' height='80'>
+						<p class='accord'>Сочетания с повторениями: </p>
+						<img src='Формулы\t1_f4.png' height='80'>
+						<p class='accord'>Размещения без повторений: </p>
+						<img src='Формулы\t1_f5.png' height='80'>
+						<p class='accord'>Размещения с повторениями: </p>
+						<img src='Формулы\t1_f6.png' height='80'>
+					</div>
+				</div>
+			</details>
+
+			<details class="details">
+				<summary class="details__title" align='left'>ˏˋ°•*⁀➷ Тема 2: Классическое определение вероятности</summary>
+				<div class="details__content">
+					<div class="video-container">
+						<video controls preload="auto">
+							<source src="Video\Классическое определение.mp4" type="video/mp4">
+						</video>
+					</div>
+					<p class='abzac'>Вероятностью события называется отношение числа элементарных исходов, благоприятствующих 
+						данному событию, к числу всех равновозможных исходов опыта, в котором может появиться это событие. 
+						Вероятность события А обозначают через Р(А) (здесь Р - первая буква французского слова probabilite - вероятность). В соответствии с определением</p>
+					<p align='center'><img src='Формулы\t2_f.webp' height="60px"></p>
+					<p>m - число элементарных исходов, благоприятствующих событию А</p>
+					<p>n - число всех равновозможных элементарных исходов опыта, образующих полную группу событий</p>
+				</div>
+			</details>
+
+			<details class="details">
+				<summary class="details__title" align='left'>ˏˋ°•*⁀➷ Тема 3: Теорема сложения вероятностей </summary>
+				<div class="details__content">
+					<div class="video-container">
+						<video controls preload="auto">
+							<source src="Video\сложение вероятностей.mp4" type="video/mp4">
+						</video>
+					</div>
+					<p class='accord'>Вероятность появления хотя бы одного из двух совместных событий равна сумме вероятностей этих событий без вероятности их совместного появления:</p>
+					<p align='center'><img src='Формулы\t3_f1.png' class="formuls"></p>
+
+					<p class='accord'>Вероятность появления одного из двух несовместных событий, равна сумме вероятностей этих событий:</p>
+					<p align='center'><img src='Формулы\t3_f2.png' class="formuls"></p>
+				</div>
+			</details>
+
+			<details class="details">
+				<summary class="details__title" align='left'>ˏˋ°•*⁀➷ Тема 4: Теорема умножения вероятностей </summary>
+				<div class="details__content" align='center'>
+					<div class="video-container">
+						<video controls preload="auto">
+							<source src="Video\умножение вероятностей.mp4" type="video/mp4">
+						</video>
+					</div>
+					<p class='abzac'>Вероятность произведения двух событий равна произведению вероятности одного из них на условную вероятность другого: </p>
+					<div class="row">
+						<div class="column" align='center'>
+							<img src='Формулы\t4_f1.png' height="60px">
+						</div>
+						<div class="column" align='center'>
+							<img src='Формулы\t4_f2.png' height="60px">
+						</div>
+					</div>
+					<p>Если A и B независимые события, то:</p>
+					<img src='Формулы\t4_f3.png' height="60px">
+				</div>
+			</details>
+			<details class="details">
+				<summary class="details__title" align='left'>ˏˋ°•*⁀➷ Тема 5: Формула полной вероятности и формула Байеса </summary>
+				<div class="details__content">
+					<div class="video-container">
+						<video controls preload="auto">
+							<source src="Video\Элементы комбинаторики.mp4" type="video/mp4">
+						</video>
+					</div>
+					<p class='abzac'>Пусть H1, Н2, …, Hn попарно несовместные события, образующие полную группу (т.е. сумма вероятностей этих событий =1). Будем называть их <strong>гипотезами.</strong></p>
+					<p>Событие А – событие, которое может наступить при условии, что наступило одно из событий-гипотез (A/Hi).</p>
+					<p align='center'>Формула полной вероятности:</p>
+					<p align='center'><img src='Формулы\t5_f1.png' class="formuls"></p>
+					<p align='center'>Формула Байеса:</p>
+					<p align='center'><img src='Формулы\t5_f2.webp' align='center' class="formuls"></p>
+					<p align='center'>где P(A) – полная вероятность</p>
+					<p align='center'>P(Hi/A) - вероятность гипотезы, при условии, что событие А произошло.</p>
+				</div>
+			</details>
+
+			<details class="details">
+				<summary class="details__title" align='left'>ˏˋ°•*⁀➷ Тема 6: Формула Бернулли </summary>
+				<div class="details__content">
+					<div class="video-container">
+						<video controls preload="auto">
+							<source src="Video\Формула Бернулли.mp4" type="video/mp4">
+						</video>
+					</div>
+					<p class='abzac'><strong>Формула Бернулли</strong> — формула в теории вероятностей, позволяющая находить вероятность появления события определённое количество раз при любом числе независимых испытаний. То есть, это вероятность того, что в <strong>n</strong> независимых испытаниях, в каждом из которых вероятность появления равна <strong>P</strong>, событие наступит ровно <strong>К</strong> раз.</p>
+					<p class='abzac'><strong>Формула справедлива только для тех независимых испытаний, в которых вероятность события сохраняется постоянной!</strong></p>
+					<p align='center'><img src='Формулы\t6_f1.png' class="formuls"></p>
+					<p align='center'>где q - вероятность противоположного события: <strong>q=1-p</strong></p>
+				</div>
+			</details>
+
+			<details class="details">
+				<summary class="details__title" align='left'>ˏˋ°•*⁀➷ Тема 7: Локальная теорема Лапласа </summary>
+				<div class="details__content">
+					<p class='abzac'>Если вероятность р появления события А в каждом испытании постоянна и 
+						отлична от нуля и единицы, то вероятность Рₙ(m) того, что событие А появится в п 
+						испытаниях ровно m раз, приближенно равна (тем точнее, чем больше n)</p>
+					<div class="video-container">
+						<video controls preload="auto">
+							<source src="Video\Локальный Лаплас.mp4" type="video/mp4">
+						</video>
+					</div>
+					<div class="row">
+						<div class="column7" align='right'>
+							<img src='Формулы\t7_f1.png' class="formuls">
+						</div>
+						<div class="column7" align='center'>
+							<img src='Формулы\t7_f2.png' class="formuls">
+						</div>
+						<div class="column7" align='left'>
+							<img src='Формулы\t7_f3.png' class="formuls">
+						</div>
+					</div>
+				</div>
+			</details>
+
+			<details class="details">
+				<summary class="details__title" align='left'>ˏˋ°•*⁀➷ Тема 8: Интегральная теорема Лапласа </summary>
+				<div class="details__content">
+					<p class='abzac'>Если вероятность р наступления события А в каждом испытании постоянна 
+						(0&#60;&#60;1), то вероятность того, что число к наступлений события А в n 
+						независимых испытаниях заключено в пределах от K1, до К2 при достаточно большом числе и приближенно равно:</p>
+					<p align='center'><img src='Формулы\t8_f1.png' class="formuls"></p>
+					<p align='center'>В этой формуле: </p>
+					<div class="row">
+						<div class="column7" align='right'>
+							<img src='Формулы\t8_f2.png' class="formuls">
+						</div>
+						<div class="column7" align='center'>
+							<img src='Формулы\t8_f3.png' class="formuls">
+						</div>
+						<div class="column7" align='left'>
+							<img src='Формулы\t8_f4.png' class="formuls">
+						</div>
+					</div>
+				</div>
+			</details>
+
+			<details class="details">
+				<summary class="details__title" align='left'>ˏˋ°•*⁀➷ Тема 9: Формула Пуассона </summary>
+				<div class="details__content">
+					<p class='abzac'>Теорема. Если вероятность р наступления события А в каждом испытании 
+						постоянна и мала, а число независимых испытаний п достаточно велико, то вероятность того, 
+						что событие А наступит m раз приближенно равна: </p>
+					<div class="row">
+						<div class="column" align='center'>
+							<img src='Формулы\t9_f1.png' class="formuls">
+						</div>
+						<div class="column" align='left'>
+							<img src='Формулы\t9_f2.png' class="formuls">
+						</div>
+					</div>
+				</div>
+			</details>
+
+			<details class="details">
+				<summary class="details__title" align='left'>ˏˋ°•*⁀➷ Тема 10: Дискретные случайные величин </summary>
+				<div class="details__content">
+					<p class="abzac">Случайной величиной называется величина, которая в результате опыта принимает то или иное числовое значение, причем заранее, до опыта, неизвестно, какое именно.  Случайная величина Х называется дискретной (прерывной), если множество ее значений конечное или бесконечное, но счетное.</p>
+					<p class="abzac">Другими словами, возможные значения дискретной случайной величину можно пронумеровать.Описать случайную величину можно с помощью ее закона распределения.					</p>
+					<p class="abzac">Законом распределения случайной величины называется всякое соотношение, устанавливающее связь между возможными значениями случайной величины и соответствующими им вероятностями.</p>
+					<p class="abzac">Закон распределения может иметь разные формы. Для дискретной случайной величины закон распределения может быть задан в виде таблицы, аналитически (в виде формулы) и графически.</p>
+					<p class="abzac">Простейшей формой задания закона распределения дискретной случайной величины X является таблица (матрица), в которой в порядке возрастания перечислены все возможные значения случайной величины и соответствующие их вероятности, т.е.</p>
+					<img src='Формулы\t10_f1.jpg' class="formuls">
+					<p class="abzac_center">или</p>
+					<img src='Формулы\t10_f2.jpg' class="formuls1">
+					<p class="abzac">Такая таблица называется рядом распределения дискретной случайной величины X.
+						Графическое изображение ряда распределения называется многоугольником (или полигоном) распределения.</p>
+					<img src='Формулы\t10_f3.jpg' class="formuls">
+					<p class="abzac">Одним из наиболее удобных и универсальных способов задания закона распределения случайной величины X является функция распределения.</p>
+					<p class="abzac">Функцией распределения (или интегральной функцией распределения)   случайной величины X называется функция , которая для любого числа  равна вероятности события, состоящего в том, что случайная величина  примет значение, меньшее, чем , т. е. .</p>
+					<p class="abzac">Геометрически функция распределения интерпретируется как вероятность того, что случайная точка X попадет левее данной точки x.</p>
+					<img src='Формулы\t10_f4.jpg' class="formuls">
+					<p class="abzac">Функция распределения обладает следующими свойствами: </p>
+					<p class="abzac">1. 0 ≤ F(x) ≤ 1;</p>
+					<p class="abzac">2. F(x) - неубывающая функция, т. е. F(x₂) ≥ F(x₁), если x₂ > x₁; </p>
+					<p class="abzac">3. F(-∞) = 0, F(+∞) = 1;</p>
+					<p class="abzac">4. F(x) - непрерывна слева в любой точке x, т.е. F(x-0) = F(x), x∈R;</p>
+					<p class="abzac">5. P(a ≤ X < b) = F(b) - F(a);</p>
+					<p class="abzac">Функция распределения дискретной случайной величины имеет вид:</p>
+					<img src='Формулы\t10_f5.jpg' class="formuls">
+					<p class="abzac">где суммирование ведется по всем индексам. Для дискретной случайной величины функция распределения есть разрывная ступенчатая функция,  непрерывная слева.</p>
+					<p class="abzac">Математическим ожиданием (или средним значением) (или )  дискретной случайной величины X называется сумма  произведений всех ее возможных значений на соответствующие вероятности этих значений.</p>
+					<p class="abzac">Если дискретная случайная величина X принимает конечное число значений x₁, x₂, ..., xₙ, то ее  математическое ожидание  находится по формуле</p>
+					<p class="abzac">M(X) = Σ<sub>i=1</sub><sup>n</sup> x<sub>i</sub> · p<sub>i</sub></p>
+					<p class="abzac">Свойства математического ожидания: </p>
+					<p class="abzac">Математическое ожидание алгебраической суммы случайных величин равно алгебраической суме их математических ожиданий.</p>
+					<p class="abzac">Постоянныймножитель можно выносить за знак математического ожидания. Так век постоянная С не зависит от того какое значение примет сл. величина X, то имеем</p>
+					<p class="abzac_center">М(СХ)=М(С)×М(Х)=С×М(Х)</p>
+					<p class="abzac">Дисперсией (рассеянием) (или ) случайной величины  называется математическое ожидание квадрата отклонения случайной величины от ее математического ожидания:</p>
+					<p class="abzac_center">D(X) = M(X - mₓ)²</p>
+					<p class="abzac">Свойства дисперсии:</p>
+					<p class="abzac">Постоянную можно выносить за знак дисперсии с возведением в квадрат.</p>
+					<p class="abzac_center">D(aX) = a²D(X)</p>
+					<p class="abzac">Если случайные величины Х и У независимы, то</p>
+					<p class="abzac_center">D(X+Y) = D(X) + D(Y)</p>
+					<p class="abzac">Средним квадратическим отклонением случайной величины называется величина</p>
+					<p class="abzac_center">σ(X) = √D(X)</p>
+					<p class="abzac">Среднее квадратическое отклонение есть мера рассеяния значений случайной величины около ее математического ожидания.</p>
+				</div>  
+			</details>
+
+			<details class="details">
+				<summary class="details__title" align='left'>ˏˋ°•*⁀➷ Тема 11: Непрерывные случайные величи </summary>
+				<div class="details__content">
+					<p class="abzac">Непрерывной случайной величиной называется случайная величина, бесконечное несчетное множество возможных значений которой есть некоторый промежуток (конечный или бесконечный) числовой оси.</p>
+					<p class="abzac">Интегральной функцией распределения непрерывной   случайной величины X называется функция F(x), которая для любого числа x∈R равна вероятности события, состоящего в том, что случайная величина  примет значение, меньшее, чем x, т. е. F(x) = P(X < x).</p>
+					<p class="abzac">Плотностью распределения непрерывной случайной величины X (или плотностью вероятности, или просто плотностью) называется функция φ(x) = F'(x)</p>
+					<p class="abzac">Функцию φ(x) называют также дифференциальной функцией распределения.</p>
+					<p class="abzac">Плотность распределения любой непрерывной случайной величины неотрицательна, т. е. φ(x) ≥ 0; обладает свойством нормированности:</p>
+					<p class="abzac_center">∫<sub>-∞</sub><sup>+∞</sup> φ(x) dx = 1; <sub>x→±∞</sub> φ(x) = 0</p>
+					<p class="abzac">График функции φ(x) называется кривой распределения.</p>
+					<p class="abzac">Функция распределения F(x) выражается через плотность распределения формулой</p>
+					<p class="abzac_center">F(x) = ∫<sub>-∞</sub><sup>x</sup> φ(t) dt</p>
+					<p class="abzac">Вероятность попадания непрерывной случайной величины  в промежуток определяется равенством:</p>
+					<p class="abzac_center">P(a ≤ X < b) = ∫<sub>a</sub><sup>b</sup> φ(x) dx</p>
+					<p class="abzac">Математическое ожидание непрерывной случайной величины X с плотностью вероятности φ(x), находится по формуле</p>
+					<p class="abzac_center">M(X) = ∫<sub>-∞</sub><sup>+∞</sup> x φ(x) dx</p>
+					<p class="abzac">Если X -  непрерывная случайная величина с плотностью φ(x), то</p>
+					<p class="abzac_center">D(X) = ∫<sub>-∞</sub><sup>+∞</sup> (x - m<sub>X</sub>)² φ(x) dx (или D(X) = ∫<sub>-∞</sub><sup>+∞</sup> x² φ(x) dx - m<sub>X</sub>²)</p>
+					<p class="abzac">Средним квадратическим отклонением случайной величины называется величина</p>
+					<p class="abzac_center">σ(X) = √D(X)</p>
+					<p class="abzac">Равномерный закон распределения</p>
+					<p class="abzac">Непрерывная случайная величина X имеет равномерный закон распределения на отрезке [a, b], если ее плотность вероятности φ(x) постоянна на этом отрезке и равна нулю вне его:</p>
+					<p class="abzac_center">φ(x) = { 1/(b-a) при a ≤ x ≤ b; 0 при x < a, x > b }</p>
+					<p class="abzac">Равномерное распределение случайной величины X на участке [a, b] (или (a, b)) обозначают следующим образом: X ∼ R[a, b].</p>
+					<p class="abzac">Функция распределения F(x) для равномерно распределенной случайной величины X, имеет вид:</p>
+					<p class="abzac_center">F(x) = { 0 при x ≤ a; (x-a)/(b-a) при a < x ≤ b; 1 при x > b }</p>
+					<p class="abzac">Математическое ожидание, дисперсия и среднее квадратическое отклонение случайной величины X, имеющей равномерное распределение, находятся по формулам:</p>
+					<p class="abzac_center">M(X) = (a + b)/2<br>
+						D(X) = (b - a)²/12<br>
+						σ(X) = (b - a)/√12</p>
+				</div>
+			</details>
+
+			<details class="details">
+				<summary class="details__title" align='left'>ˏˋ°•*⁀➷ Тема 12: Числовые характеристики вариационного ряда </summary>
+				<div class="details__content">
+					<p class="abzac"><strong>Вариационным рядом</strong> называется ранжированный в порядке возрастания ряд значений (вариантов) с соответствующими им частотами.</p>
+					<table border="1" cellspacing="0" cellpadding="5" align="center">
+						<tr>
+							<th>Значения x<sub>i</sub></th>
+							<td>x<sub>1</sub></td>
+							<td>x<sub>2</sub></td>
+							<td>...</td>
+							<td>x<sub>k</sub></td>
+						</tr>
+						<tr>
+							<th>Частота n<sub>i</sub></th>
+							<td>n<sub>1</sub></td>
+							<td>n<sub>2</sub></td>
+							<td>...</td>
+							<td>n<sub>k</sub></td>
+						</tr>
+						<tr>
+							<th>Частости w<sub>i</sub> = n<sub>i</sub>/n</th>
+							<td>w<sub>1</sub></td>
+							<td>w<sub>2</sub></td>
+							<td>...</td>
+							<td>w<sub>k</sub></td>
+						</tr>
+					</table>
+					
+					<p class="abzac">Выборочная средняя: </p>
+					<p class="abzac_center">X̅ = (∑<sub>i=1</sub><sup>m</sup> x<sub>i</sub> · n<sub>i</sub>) / n</p>
+					<p class="abzac">Выборочная дисперсия находится по формуле: </p>
+					<p class="abzac_center">D<sub>B</sub> = (∑<sub>i=1</sub><sup>m</sup> x<sub>i</sub>² · n<sub>i</sub>) / n - X̄²</p>
+					<p class="abzac">Выборочное среднее квадратичное отклонение: </p>
+					<p class="abzac_center">σ<sub>B</sub> = √D<sub>B</sub></p>
+					<p class="abzac">Размахом вариации называется число: </p>
+					<p class="abzac_center">R = x<sub>max</sub> - x<sub>min</sub></p>
+					<p class="abzac">Модой вариационного ряда Mo называется то из значений 1x, 2x, 3x, …, nx, которому соответствует наибольшая частота.</p>
+					<p class="abzac">Медиана Me — это значение варианты, которая является серединой вариационного ряда. Если количество вариант четное, то медиана вычисляется как среднее двух вариант, находящихся в середине множества.</p>
+
+				</div>
+			</details>
+
+		</div>
+		
+	    <div class="clear"></div>
+		<div id="footer">
+			<p>Богородская Екатерина Александровна</p>
+      		<p>8 953 937 12 99 / @kuturuni</p>
+      		<p>Тюрина Марина Александровна</p>
+      		<p>89009155575   / @marina_tuyrina</p>
+		</div>
+	</div>
+		
+</body>
+</html>
